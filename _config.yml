@@ -1,1 +1,58 @@
+# ==========================================
+# TIME-BERRY | OFFICIAL CONFIGURATION
+# ==========================================
 
+# Website Information
+title: "TIME-BERRY"
+author: "Time-Berry"
+description: >-
+  Explore science, technology, programming,
+  mathematics, innovation and the future.
+  A universe of knowledge and ideas.
+
+# Website URL
+url: "https://timevary.github.io"
+baseurl: ""
+
+# Theme
+theme: minima
+
+# Website Language
+lang: en
+
+# Markdown Configuration
+markdown: kramdown
+highlighter: rouge
+
+# Permalinks
+permalink: /:categories/:title/
+
+# Build Settings
+timezone: Asia/Kolkata
+future: false
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Exclude unnecessary files
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - .gitignore
+
+# Minima Configuration
+minima:
+  skin: dark
+  social_links: []
+
+# Default Layout
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
