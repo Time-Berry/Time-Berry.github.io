@@ -362,8 +362,8 @@ body {
     <details class="card">
       <summary>👤 Personal Profile</summary>
       <p>
-        Name: YOUR NAME<br><br>
-        Class: YOUR CLASS<br><br>
+        Name: Chirag Dixit<br><br>
+        Class: Class 10th<br><br>
         Board: CBSE<br><br>
         Interests: Science, Technology and Programming.
       </p>
@@ -372,8 +372,8 @@ body {
     <details class="card">
       <summary>🎓 Academic Profile</summary>
       <p>
-        Class: YOUR CLASS<br><br>
-        Percentage: YOUR PERCENTAGE<br><br>
+        Class: 9th<br><br>
+        Percentage: 92.83<br><br>
         Favourite Subjects: Mathematics, Physics and Computer Science.
       </p>
     </details>
@@ -413,6 +413,7 @@ body {
         develop innovative ideas and
         contribute through knowledge
         and creativity.
+        I want to give the world anther    P.O.V. I will definitely do that.
       </p>
     </details>
 
