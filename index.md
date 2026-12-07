@@ -1389,6 +1389,65 @@ a:hover {
   </div>
 </section>
 
+<!-- TIME AURA ARTICLE LIBRARY -->
+
+<section class="ta-section" id="articles">
+  <div class="ta-kicker">07 / Explore my writings</div>
+  <h2 class="ta-heading">The <span>TIME AURA</span> Archives</h2>
+
+  <p class="ta-intro">
+    Explore my articles, scientific explanations, research notes
+    and thoughts about time, space, physics and technology.
+  </p>
+
+  <div class="ta-grid">
+
+    <article class="ta-card ta-card-cyan">
+      <div class="ta-icon">⏳</div>
+      <h3>Time & Realities</h3>
+      <p>
+        Exploring the concept of time, different dimensions
+        and the mysteries of reality.
+      </p>
+      <a class="ta-card-link" href="{{ '/time-realities/' | relative_url }}">
+        Read Article →
+      </a>
+    </article>
+
+    <article class="ta-card ta-card-purple">
+      <div class="ta-icon">🌌</div>
+      <h3>Space & The Universe</h3>
+      <p>
+        Discover fascinating concepts about galaxies,
+        stars, black holes and the universe.
+      </p>
+      <a class="ta-card-link" href="{{ '/categories/space/' | relative_url }}">
+        Explore Articles →
+      </a>
+    </article>
+
+    <article class="ta-card ta-card-blue">
+      <div class="ta-icon">⚛️</div>
+      <h3>Physics & Relativity</h3>
+      <p>
+        Learn about spacetime, gravity, relativity
+        and the fundamental laws of nature.
+      </p>
+      <a class="ta-card-link" href="{{ '/categories/physics/' | relative_url }}">
+        Explore Articles →
+      </a>
+    </article>
+
+  </div>
+
+  <div style="text-align:center; margin-top:25px;">
+    <a class="ta-button ta-button-primary"
+       href="{{ '/blog/' | relative_url }}">
+      View All Articles →
+    </a>
+  </div>
+</section>
+
 <!-- ==================================================
      09. SCIENCE TOPIC NOTES
 ================================================== -->
